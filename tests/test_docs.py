@@ -126,3 +126,16 @@ def test_the_review_prompt_in_the_docs_is_the_one_in_the_script():
     )
     quote = quote[quote.index("A colleague") :]
     assert quote in script
+
+
+def test_counts_of_similar_projects():
+    page = (ROOT / "docs/similar-projects.md").read_text()
+    projects = g.read("similar-projects.csv")
+    assert len(projects) == 100 == len({r["project"] for r in projects})
+    assert f"{sum(r['shows_a_number'] == 'yes' for r in projects)} of the 100 give a number" in page
+    ideas = g.read("similar-ideas.csv")
+    assert f"All {len(ideas)} mechanisms" in page
+    counts = [int(n) for n in re.findall(r"^\| [^|]+ \| (\d+) \| [^|]+ \|$", page, re.M)]
+    left = [int(r["projects"]) for r in ideas]
+    for n in counts:
+        left.remove(n)  # every count of the page is the count of an idea

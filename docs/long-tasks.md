@@ -27,6 +27,8 @@ On five new tasks with Claude Haiku 5.5:
 Small steps beat one session with the same window by 8 points (95% range 1 to 15, over the five tasks). Between small steps and the 1M
 window no difference was shown: it was better on `shell-completion` (95.3% against 91.0%), small steps on `mock-includes`.
 
+"1M window" is Claude Code's default for Haiku 5.5. The model could hold 1M tokens, but Claude Code compacts at about 367,000.
+
 Two limits: the other side was a plain session **without** a review, so a part of the gain may come from the review alone. And four of the five
 tasks are in repositories that the choosing round used, too.
 

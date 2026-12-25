@@ -141,6 +141,7 @@ That the same holds for a larger model with a much larger task is likely, but [n
 | [Results](docs/results.md) | All tables, made from the data |
 | [What settings, hooks and flags do](docs/facts.md) | 67 statements, each tried |
 | [How it was tested](docs/how-tested.md) | Tasks, rules, grading, corrections |
+| [Similar projects](docs/similar-projects.md) | 100 repositories with the same goal: their ideas, and which of them show a number |
 | [What is not tested](docs/not-tested.md) | Open questions, and where these numbers may mislead |
 
 ## Contributing
