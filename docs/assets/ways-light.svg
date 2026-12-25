@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="618" viewBox="0 0 820 618" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Seven long tasks: all ways of working</title>
+<rect width="820" height="618" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="16" font-weight="600" text-anchor="start" fill="#1f2328">Seven long tasks: all ways of working</text>
+<text x="20.0" y="48.0" font-size="13" text-anchor="start" fill="#59636e">Mean share of the hidden tests passed, dollars and minutes a run. The scale starts at 80%.</text>
+<line x1="260.0" y1="70.0" x2="260.0" y2="584.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="260.0" y="602.0" font-size="11" text-anchor="middle" fill="#59636e">80%</text>
+<line x1="342.5" y1="70.0" x2="342.5" y2="584.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="342.5" y="602.0" font-size="11" text-anchor="middle" fill="#59636e">85%</text>
+<line x1="425.0" y1="70.0" x2="425.0" y2="584.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="425.0" y="602.0" font-size="11" text-anchor="middle" fill="#59636e">90%</text>
+<line x1="507.5" y1="70.0" x2="507.5" y2="584.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="507.5" y="602.0" font-size="11" text-anchor="middle" fill="#59636e">95%</text>
+<line x1="590.0" y1="70.0" x2="590.0" y2="584.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="590.0" y="602.0" font-size="11" text-anchor="middle" fill="#59636e">100%</text>
+<text x="660.0" y="64.0" font-size="11" text-anchor="end" fill="#59636e">passed</text>
+<text x="730.0" y="64.0" font-size="11" text-anchor="end" fill="#59636e">per run</text>
+<text x="795.0" y="64.0" font-size="11" text-anchor="end" fill="#59636e">minutes</text>
+<text x="246.0" y="94.0" font-size="13" text-anchor="end" fill="#1f2328">One session, 1M window</text>
+<line x1="260.0" y1="90.0" x2="584.5" y2="90.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="584.5" cy="90.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session, 1M window: 99.7%</title></circle>
+<text x="660.0" y="94.0" font-size="13" text-anchor="end" fill="#1f2328">99.7%</text>
+<text x="730.0" y="94.0" font-size="13" text-anchor="end" fill="#1f2328">$0.99</text>
+<text x="795.0" y="94.0" font-size="13" text-anchor="end" fill="#1f2328">21</text>
+<text x="246.0" y="119.0" font-size="13" text-anchor="end" fill="#1f2328">Small steps, 133k window</text>
+<line x1="260.0" y1="115.0" x2="579.0" y2="115.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="579.0" cy="115.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>Small steps, 133k window: 99.3%</title></circle>
+<text x="660.0" y="119.0" font-size="13" text-anchor="end" fill="#1f2328">99.3%</text>
+<text x="730.0" y="119.0" font-size="13" text-anchor="end" fill="#1f2328">$0.34</text>
+<text x="795.0" y="119.0" font-size="13" text-anchor="end" fill="#1f2328">50</text>
+<text x="246.0" y="144.0" font-size="13" font-weight="600" text-anchor="end" fill="#1f2328">Small steps</text>
+<line x1="260.0" y1="140.0" x2="574.5" y2="140.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="574.5" cy="140.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>Small steps: 99.1%</title></circle>
+<text x="660.0" y="144.0" font-size="13" font-weight="600" text-anchor="end" fill="#1f2328">99.1%</text>
+<text x="730.0" y="144.0" font-size="13" font-weight="600" text-anchor="end" fill="#1f2328">$0.33</text>
+<text x="795.0" y="144.0" font-size="13" font-weight="600" text-anchor="end" fill="#1f2328">46</text>
+<text x="246.0" y="169.0" font-size="13" text-anchor="end" fill="#1f2328">One session + two reviews</text>
+<line x1="260.0" y1="165.0" x2="558.5" y2="165.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="558.5" cy="165.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + two reviews: 98.1%</title></circle>
+<text x="660.0" y="169.0" font-size="13" text-anchor="end" fill="#1f2328">98.1%</text>
+<text x="730.0" y="169.0" font-size="13" text-anchor="end" fill="#1f2328">$0.28</text>
+<text x="795.0" y="169.0" font-size="13" text-anchor="end" fill="#1f2328">38</text>
+<text x="246.0" y="194.0" font-size="13" text-anchor="end" fill="#1f2328">Summary rules + request again</text>
+<line x1="260.0" y1="190.0" x2="558.1" y2="190.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="558.1" cy="190.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>Summary rules + request again: 98.1%</title></circle>
+<text x="660.0" y="194.0" font-size="13" text-anchor="end" fill="#1f2328">98.1%</text>
+<text x="730.0" y="194.0" font-size="13" text-anchor="end" fill="#1f2328">$0.24</text>
+<text x="795.0" y="194.0" font-size="13" text-anchor="end" fill="#1f2328">27</text>
+<text x="246.0" y="219.0" font-size="13" text-anchor="end" fill="#1f2328">One session + review</text>
+<line x1="260.0" y1="215.0" x2="550.8" y2="215.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="550.8" cy="215.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + review: 97.6%</title></circle>
+<text x="660.0" y="219.0" font-size="13" text-anchor="end" fill="#1f2328">97.6%</text>
+<text x="730.0" y="219.0" font-size="13" text-anchor="end" fill="#1f2328">$0.24</text>
+<text x="795.0" y="219.0" font-size="13" text-anchor="end" fill="#1f2328">29</text>
+<text x="246.0" y="244.0" font-size="13" text-anchor="end" fill="#1f2328">One session + summary rules</text>
+<line x1="260.0" y1="240.0" x2="547.1" y2="240.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="547.1" cy="240.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + summary rules: 97.4%</title></circle>
+<text x="660.0" y="244.0" font-size="13" text-anchor="end" fill="#1f2328">97.4%</text>
+<text x="730.0" y="244.0" font-size="13" text-anchor="end" fill="#1f2328">$0.22</text>
+<text x="795.0" y="244.0" font-size="13" text-anchor="end" fill="#1f2328">25</text>
+<text x="246.0" y="269.0" font-size="13" text-anchor="end" fill="#1f2328">One session + stop check</text>
+<line x1="260.0" y1="265.0" x2="543.3" y2="265.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="543.3" cy="265.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + stop check: 97.2%</title></circle>
+<text x="660.0" y="269.0" font-size="13" text-anchor="end" fill="#1f2328">97.2%</text>
+<text x="730.0" y="269.0" font-size="13" text-anchor="end" fill="#1f2328">$0.27</text>
+<text x="795.0" y="269.0" font-size="13" text-anchor="end" fill="#1f2328">35</text>
+<text x="246.0" y="294.0" font-size="13" text-anchor="end" fill="#1f2328">One session + request again</text>
+<line x1="260.0" y1="290.0" x2="538.1" y2="290.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="538.1" cy="290.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + request again: 96.9%</title></circle>
+<text x="660.0" y="294.0" font-size="13" text-anchor="end" fill="#1f2328">96.9%</text>
+<text x="730.0" y="294.0" font-size="13" text-anchor="end" fill="#1f2328">$0.24</text>
+<text x="795.0" y="294.0" font-size="13" text-anchor="end" fill="#1f2328">28</text>
+<text x="246.0" y="319.0" font-size="13" text-anchor="end" fill="#1f2328">One session + Anthropic&#x27;s prompt</text>
+<line x1="260.0" y1="315.0" x2="537.0" y2="315.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="537.0" cy="315.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + Anthropic&#x27;s prompt: 96.8%</title></circle>
+<text x="660.0" y="319.0" font-size="13" text-anchor="end" fill="#1f2328">96.8%</text>
+<text x="730.0" y="319.0" font-size="13" text-anchor="end" fill="#1f2328">$0.20</text>
+<text x="795.0" y="319.0" font-size="13" text-anchor="end" fill="#1f2328">22</text>
+<text x="246.0" y="344.0" font-size="13" text-anchor="end" fill="#1f2328">One session + two reviews, low effort</text>
+<line x1="260.0" y1="340.0" x2="531.1" y2="340.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="531.1" cy="340.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + two reviews, low effort: 96.4%</title></circle>
+<text x="660.0" y="344.0" font-size="13" text-anchor="end" fill="#1f2328">96.4%</text>
+<text x="730.0" y="344.0" font-size="13" text-anchor="end" fill="#1f2328">$0.20</text>
+<text x="795.0" y="344.0" font-size="13" text-anchor="end" fill="#1f2328">28</text>
+<text x="246.0" y="369.0" font-size="13" text-anchor="end" fill="#1f2328">One session, low effort</text>
+<line x1="260.0" y1="365.0" x2="504.3" y2="365.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="504.3" cy="365.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session, low effort: 94.8%</title></circle>
+<text x="660.0" y="369.0" font-size="13" text-anchor="end" fill="#1f2328">94.8%</text>
+<text x="730.0" y="369.0" font-size="13" text-anchor="end" fill="#1f2328">$0.12</text>
+<text x="795.0" y="369.0" font-size="13" text-anchor="end" fill="#1f2328">16</text>
+<text x="246.0" y="394.0" font-size="13" text-anchor="end" fill="#1f2328">One session, 133k window</text>
+<line x1="260.0" y1="390.0" x2="502.4" y2="390.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="502.4" cy="390.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session, 133k window: 94.7%</title></circle>
+<text x="660.0" y="394.0" font-size="13" text-anchor="end" fill="#1f2328">94.7%</text>
+<text x="730.0" y="394.0" font-size="13" text-anchor="end" fill="#1f2328">$0.19</text>
+<text x="795.0" y="394.0" font-size="13" text-anchor="end" fill="#1f2328">20</text>
+<text x="246.0" y="419.0" font-size="13" text-anchor="end" fill="#1f2328">Summary rules + small steps</text>
+<line x1="260.0" y1="415.0" x2="502.3" y2="415.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="502.3" cy="415.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>Summary rules + small steps: 94.7%</title></circle>
+<text x="660.0" y="419.0" font-size="13" text-anchor="end" fill="#1f2328">94.7%</text>
+<text x="730.0" y="419.0" font-size="13" text-anchor="end" fill="#1f2328">$0.35</text>
+<text x="795.0" y="419.0" font-size="13" text-anchor="end" fill="#1f2328">49</text>
+<text x="246.0" y="444.0" font-size="13" text-anchor="end" fill="#1f2328">One session + checklist</text>
+<line x1="260.0" y1="440.0" x2="499.1" y2="440.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="499.1" cy="440.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + checklist: 94.5%</title></circle>
+<text x="660.0" y="444.0" font-size="13" text-anchor="end" fill="#1f2328">94.5%</text>
+<text x="730.0" y="444.0" font-size="13" text-anchor="end" fill="#1f2328">$0.26</text>
+<text x="795.0" y="444.0" font-size="13" text-anchor="end" fill="#1f2328">32</text>
+<text x="246.0" y="469.0" font-size="13" text-anchor="end" fill="#1f2328">One session + checklist, low effort</text>
+<line x1="260.0" y1="465.0" x2="479.6" y2="465.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="479.6" cy="465.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + checklist, low effort: 93.3%</title></circle>
+<text x="660.0" y="469.0" font-size="13" text-anchor="end" fill="#1f2328">93.3%</text>
+<text x="730.0" y="469.0" font-size="13" text-anchor="end" fill="#1f2328">$0.14</text>
+<text x="795.0" y="469.0" font-size="13" text-anchor="end" fill="#1f2328">18</text>
+<text x="246.0" y="494.0" font-size="13" text-anchor="end" fill="#1f2328">One session, high effort</text>
+<line x1="260.0" y1="490.0" x2="404.1" y2="490.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="404.1" cy="490.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session, high effort: 88.7%</title></circle>
+<text x="660.0" y="494.0" font-size="13" text-anchor="end" fill="#1f2328">88.7%</text>
+<text x="730.0" y="494.0" font-size="13" text-anchor="end" fill="#1f2328">$0.39</text>
+<text x="795.0" y="494.0" font-size="13" text-anchor="end" fill="#1f2328">39</text>
+<text x="246.0" y="519.0" font-size="13" text-anchor="end" fill="#1f2328">One session</text>
+<line x1="260.0" y1="515.0" x2="382.4" y2="515.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="382.4" cy="515.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session: 87.4%</title></circle>
+<text x="660.0" y="519.0" font-size="13" text-anchor="end" fill="#1f2328">87.4%</text>
+<text x="730.0" y="519.0" font-size="13" text-anchor="end" fill="#1f2328">$0.21</text>
+<text x="795.0" y="519.0" font-size="13" text-anchor="end" fill="#1f2328">24</text>
+<text x="246.0" y="544.0" font-size="13" text-anchor="end" fill="#1f2328">One session + transcript search</text>
+<line x1="260.0" y1="540.0" x2="341.4" y2="540.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="341.4" cy="540.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>One session + transcript search: 84.9%</title></circle>
+<text x="660.0" y="544.0" font-size="13" text-anchor="end" fill="#1f2328">84.9%</text>
+<text x="730.0" y="544.0" font-size="13" text-anchor="end" fill="#1f2328">$0.25</text>
+<text x="795.0" y="544.0" font-size="13" text-anchor="end" fill="#1f2328">28</text>
+<text x="246.0" y="569.0" font-size="13" text-anchor="end" fill="#1f2328">Summary rules + review</text>
+<line x1="260.0" y1="565.0" x2="341.0" y2="565.0" stroke="#d1d9e0" stroke-width="2"/>
+<circle cx="341.0" cy="565.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>Summary rules + review: 84.9%</title></circle>
+<text x="660.0" y="569.0" font-size="13" text-anchor="end" fill="#1f2328">84.9%</text>
+<text x="730.0" y="569.0" font-size="13" text-anchor="end" fill="#1f2328">$0.30</text>
+<text x="795.0" y="569.0" font-size="13" text-anchor="end" fill="#1f2328">36</text>
+</svg>

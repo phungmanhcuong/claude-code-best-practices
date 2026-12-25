@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="304" viewBox="0 0 820 304" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Hidden tests passed on five new long tasks</title>
+<rect width="820" height="304" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="16" font-weight="600" text-anchor="start" fill="#1f2328">Hidden tests passed on five new long tasks</text>
+<text x="20.0" y="48.0" font-size="13" text-anchor="start" fill="#59636e">One dot is one run of Claude Code with Haiku 5.5. The upright line is the mean over the tasks.</text>
+<line x1="220.0" y1="70.0" x2="220.0" y2="268.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="220.0" y="288.0" font-size="11" text-anchor="middle" fill="#59636e">50%</text>
+<line x1="300.0" y1="70.0" x2="300.0" y2="268.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="300.0" y="288.0" font-size="11" text-anchor="middle" fill="#59636e">60%</text>
+<line x1="380.0" y1="70.0" x2="380.0" y2="268.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="380.0" y="288.0" font-size="11" text-anchor="middle" fill="#59636e">70%</text>
+<line x1="460.0" y1="70.0" x2="460.0" y2="268.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="460.0" y="288.0" font-size="11" text-anchor="middle" fill="#59636e">80%</text>
+<line x1="540.0" y1="70.0" x2="540.0" y2="268.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="540.0" y="288.0" font-size="11" text-anchor="middle" fill="#59636e">90%</text>
+<line x1="620.0" y1="70.0" x2="620.0" y2="268.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="620.0" y="288.0" font-size="11" text-anchor="middle" fill="#59636e">100%</text>
+<text x="720.0" y="64.0" font-size="11" text-anchor="end" fill="#59636e">per run</text>
+<text x="795.0" y="64.0" font-size="11" text-anchor="end" fill="#59636e">minutes</text>
+<text x="202.0" y="98.0" font-size="13" font-weight="600" text-anchor="end" fill="#1f2328">Small steps</text>
+<text x="202.0" y="115.0" font-size="11" text-anchor="end" fill="#59636e">100k window</text>
+<circle cx="524.0" cy="102.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>shell-completion: 88.0%, $0.47</title></circle>
+<circle cx="572.0" cy="102.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>shell-completion: 94.0%, $0.46</title></circle>
+<circle cx="597.1" cy="102.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>schema-second: 97.1%, $0.32</title></circle>
+<circle cx="608.6" cy="102.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>schema-second: 98.6%, $0.34</title></circle>
+<circle cx="609.3" cy="113.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>jinja-second: 98.7%, $0.45</title></circle>
+<circle cx="614.7" cy="91.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>jinja-second: 99.3%, $0.44</title></circle>
+<circle cx="620.0" cy="102.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>lambda-second: 100.0%, $0.35</title></circle>
+<circle cx="620.0" cy="124.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>lambda-second: 100.0%, $0.30</title></circle>
+<circle cx="620.0" cy="80.0" r="6" fill="#1a7f37" stroke="#ffffff" stroke-width="2"><title>mock-includes: 100.0%, $0.48</title></circle>
+<line x1="600.6" y1="78" x2="600.6" y2="126" stroke="#1f2328" stroke-width="2"/>
+<text x="720.0" y="106.0" font-size="13" font-weight="600" text-anchor="end" fill="#1f2328">$0.41</text>
+<text x="795.0" y="106.0" font-size="13" font-weight="600" text-anchor="end" fill="#1f2328">71</text>
+<text x="202.0" y="160.0" font-size="13" text-anchor="end" fill="#1f2328">One session, 1M window</text>
+<text x="202.0" y="177.0" font-size="11" text-anchor="end" fill="#59636e">1M window</text>
+<circle cx="562.9" cy="164.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>schema-second: 92.9%, $0.79</title></circle>
+<circle cx="571.5" cy="175.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>mock-includes: 93.9%, $2.62</title></circle>
+<circle cx="582.7" cy="164.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>shell-completion: 95.3%, $1.33</title></circle>
+<circle cx="608.6" cy="164.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>schema-second: 98.6%, $0.87</title></circle>
+<circle cx="613.7" cy="175.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>lambda-second: 99.2%, $0.51</title></circle>
+<circle cx="614.7" cy="153.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>jinja-second: 99.3%, $1.09</title></circle>
+<line x1="593.6" y1="140" x2="593.6" y2="188" stroke="#1f2328" stroke-width="2"/>
+<text x="720.0" y="168.0" font-size="13" text-anchor="end" fill="#1f2328">$1.28</text>
+<text x="795.0" y="168.0" font-size="13" text-anchor="end" fill="#1f2328">33</text>
+<text x="202.0" y="222.0" font-size="13" text-anchor="end" fill="#1f2328">One session</text>
+<text x="202.0" y="239.0" font-size="11" text-anchor="end" fill="#59636e">100k window</text>
+<circle cx="278.7" cy="226.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>shell-completion: 57.3%, $0.19</title></circle>
+<circle cx="505.7" cy="226.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>schema-second: 85.7%, $0.21</title></circle>
+<circle cx="522.9" cy="226.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>schema-second: 87.9%, $0.30</title></circle>
+<circle cx="547.3" cy="226.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>mock-includes: 90.9%, $0.26</title></circle>
+<circle cx="566.7" cy="226.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>jinja-second: 93.3%, $0.22</title></circle>
+<circle cx="566.7" cy="237.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>shell-completion: 93.3%, $0.24</title></circle>
+<circle cx="598.7" cy="226.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>jinja-second: 97.3%, $0.22</title></circle>
+<circle cx="607.3" cy="237.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>lambda-second: 98.4%, $0.16</title></circle>
+<circle cx="607.3" cy="215.0" r="6" fill="#6e7781" stroke="#ffffff" stroke-width="2"><title>lambda-second: 98.4%, $0.19</title></circle>
+<line x1="534.8" y1="202" x2="534.8" y2="250" stroke="#1f2328" stroke-width="2"/>
+<text x="720.0" y="230.0" font-size="13" text-anchor="end" fill="#1f2328">$0.23</text>
+<text x="795.0" y="230.0" font-size="13" text-anchor="end" fill="#1f2328">35</text>
+</svg>

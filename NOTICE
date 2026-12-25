@@ -1,0 +1,9 @@
+Claude Code best practices
+Copyright 2026 phungmanhcuong
+
+This project is not affiliated with, endorsed by, or sponsored by Anthropic. "Claude" and "Claude Code" are trademarks of
+Anthropic, PBC.
+
+kit/hooks/guard.py takes up ideas from the public documentation of destructive_command_guard, cc-safety-net,
+claude-night-guard, claude-code-hooks-mastery and bouncer; no code was copied. kit/kb.py loads the model
+minishlab/blink-code-16M (MIT license) on request; the model is not part of this repository.

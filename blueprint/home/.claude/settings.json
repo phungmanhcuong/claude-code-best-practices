@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "~/knowledge"
+    ]
+  },
+  "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "medium",
+      "autoCompactWindow": 100000
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -n \"$LONG_TASK\" ] || echo 'Write the summary for someone who continues this work with nothing else: (1) every requirement of the request that is not yet proven done, word for word with its exact texts, names and limits; (2) what is done and which check proved it; (3) facts found about the code: file, line, name, behaviour; (4) what was tried and failed; (5) the next step. Leave out the story of how you got there.'"
+          }
+        ]
+      }
+    ]
+  }
+}

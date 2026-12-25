@@ -1,0 +1,245 @@
+status,task,kind,way,round,hidden_passed,hidden_total,old_tests_broken,solved,solved_strict,dollars_arm,dollars_planning,dollars_work,input_tokens,cache_write_tokens,cache_read_tokens,output_tokens,api_requests,turns,minutes_wall,minutes_model,peak_context_tokens,subagents,plan_words,note
+counted,bug-reports,long,no-plan,1,78,78,0,1,1,3.5311,0,3.5311,36,296757,3815111,64206,18,47,11.8,8.84,310674,0,0,
+counted,bug-reports,long,no-plan,2,78,78,0,1,1,3.7449,0,3.7449,34,298845,3524505,77283,17,45,16.2,10.43,315047,0,0,
+counted,bug-reports,long,no-plan,3,78,78,0,1,1,3.8129,0,3.8129,34,308364,3867121,74878,17,51,14.3,10.3,324486,0,0,
+counted,bug-reports,long,no-plan,4,78,78,0,1,0,3.381,0,3.381,32,286167,3000045,67500,16,41,14.0,9.41,302312,0,0,
+counted,bug-reports,long,no-plan,5,78,78,0,1,1,3.6598,0,3.6598,40,281686,4174426,70816,20,50,13.6,9.85,297770,0,0,
+counted,bug-reports,long,plan-same-session,1,78,78,0,1,1,3.8949,2.2468,1.648,40,296522,4316095,77444,20,44,15.2,10.63,312605,0,865,
+counted,bug-reports,long,plan-same-session,2,78,78,0,1,1,3.6721,2.4409,1.2312,38,313864,4057355,64560,18,55,13.1,8.71,329954,0,963,
+counted,bug-reports,long,plan-same-session,3,78,78,0,1,1,3.5131,2.3519,1.1612,36,279847,3503155,70657,18,45,12.2,9.43,296033,0,1072,
+counted,bug-reports,long,plan-same-session,4,78,78,0,1,1,3.8334,2.4446,1.3888,50,275627,4738105,75373,24,48,16.6,10.18,291833,0,926,
+counted,bug-reports,long,plan-same-session,5,78,78,0,1,1,3.6789,1.9996,1.6793,40,278333,4059230,73759,20,50,15.6,10.06,294439,0,940,
+counted,bug-reports,long,plan-fresh-session,1,78,78,0,1,1,4.2338,2.2468,1.9869,26,174158,1426618,41535,13,26,9.3,5.26,174987,0,0,
+counted,bug-reports,long,plan-fresh-session,2,78,78,0,1,1,4.685,2.4409,2.2441,30,195896,2207145,41153,15,39,9.9,5.32,212245,0,0,
+counted,bug-reports,long,plan-fresh-session,3,78,78,0,1,1,4.3051,2.3519,1.9532,30,172427,1646486,38081,15,23,8.4,4.88,173161,0,0,
+counted,bug-reports,long,plan-fresh-session,4,78,78,0,1,1,4.8275,2.4446,2.3828,40,169539,2566263,51087,20,35,12.3,6.69,185494,0,0,
+counted,bug-reports,long,plan-fresh-session,5,78,78,0,1,1,4.3734,1.9996,2.3738,32,203665,2316637,44599,16,40,12.5,5.76,217360,0,0,
+counted,bug-reports,long,plan-fresh-session-with-path,1,78,78,0,1,1,4.1998,2.2468,1.9529,30,148252,1485570,45722,15,25,9.9,5.9,161803,0,0,
+counted,bug-reports,long,plan-fresh-session-with-path,2,78,78,0,1,1,4.804,2.4409,2.3631,36,183292,2397580,48348,18,33,10.1,6.34,197061,0,0,
+counted,bug-reports,long,plan-fresh-session-with-path,3,78,78,0,1,1,4.1798,2.3519,1.8279,32,148583,1682626,37417,16,27,10.7,4.73,162292,0,0,
+counted,jinja-match,long,no-plan,1,130,130,0,1,1,3.4555,0,3.4555,22,281861,1227605,90028,11,23,13.2,12.08,208322,0,0,
+counted,jinja-match,long,no-plan,2,130,130,0,1,1,3.4042,0,3.4042,22,299238,1294896,82448,11,22,13.5,10.96,210485,0,0,
+counted,jinja-match,long,no-plan,3,130,130,0,1,1,3.4233,0,3.4233,22,274361,1488581,87686,11,19,14.3,11.82,213681,0,0,
+counted,jinja-match,long,no-plan,4,130,130,0,1,1,3.2795,0,3.2795,18,291643,1039421,80668,9,17,13.0,10.69,206351,0,0,
+counted,jinja-match,long,no-plan,5,130,130,0,1,1,3.0371,0,3.0371,18,256489,925845,78472,9,23,11.6,10.36,198745,0,0,
+counted,jinja-match,long,plan-same-session,1,130,130,0,1,1,3.9088,2.3771,1.5318,32,325766,2124921,92744,15,34,16.5,12.25,233094,0,965,
+counted,jinja-match,long,plan-same-session,2,130,130,0,1,1,4.1209,2.2558,1.8651,32,338086,2467567,96839,16,29,15.3,12.84,246886,0,1020,
+counted,jinja-match,long,plan-same-session,3,130,130,0,1,0,3.9333,2.1926,1.7407,30,311574,2121710,97548,15,26,16.6,12.9,226435,0,991,
+counted,jinja-match,long,plan-same-session,4,130,130,0,1,1,4.7101,2.7148,1.9954,40,395811,3552958,101017,19,32,17.3,13.41,271714,0,1128,
+counted,jinja-match,long,plan-same-session,5,130,130,0,1,1,4.1927,2.4935,1.6992,28,362077,2181311,97296,14,29,15.0,12.99,257180,0,1090,
+counted,jinja-match,long,plan-fresh-session,1,129,130,0,0,0,5.1952,2.3771,2.8181,26,200630,1764731,73094,13,26,11.0,9.56,216527,0,0,
+counted,jinja-match,long,plan-fresh-session,2,130,130,0,1,1,5.2666,2.2558,3.0108,32,186625,2258769,81291,16,28,15.8,10.48,200463,0,0,
+counted,jinja-match,long,plan-fresh-session,3,130,130,0,1,0,5.1091,2.1926,2.9164,26,193188,1627133,81248,13,24,11.9,10.25,206838,0,0,
+counted,jinja-match,long,plan-fresh-session,4,130,130,0,1,1,5.9485,2.7148,3.2338,46,195795,3179987,80931,22,33,18.2,10.36,209471,0,0,
+counted,jinja-match,long,plan-fresh-session,5,130,130,0,1,1,5.102,2.4935,2.6086,22,174492,1329020,73510,11,21,11.5,9.53,190406,0,0,
+counted,jinja-match,long,plan-fresh-session-with-path,1,130,130,0,1,1,5.1801,2.3771,2.803,28,189841,1824265,74441,14,22,16.0,9.49,203566,0,0,
+counted,jinja-match,long,plan-fresh-session-with-path,2,130,130,0,1,1,5.3242,2.2558,3.0684,30,200536,2126951,82012,15,22,13.2,10.48,214180,0,0,
+counted,jinja-match,long,plan-fresh-session-with-path,3,130,130,0,1,0,4.9785,2.1926,2.7859,20,184443,1250473,80675,10,19,13.4,10.15,200357,0,0,
+counted,jinja-filter,small,no-plan,1,18,18,0,1,1,0.2015,0,0.2015,8,17025,87740,4942,4,5,1.3,0.67,32720,0,0,
+counted,jinja-filter,small,no-plan,2,18,18,0,1,1,0.2172,0,0.2172,8,15869,86000,6033,4,4,1.6,0.8,31646,0,0,
+counted,jinja-filter,small,no-plan,3,18,18,0,1,1,0.2189,0,0.2189,10,16321,110879,5754,5,5,1.6,0.78,31963,0,0,
+counted,jinja-filter,small,no-plan,4,18,18,0,1,1,0.2097,0,0.2097,8,17014,89550,5336,4,5,1.6,0.69,32851,0,0,
+counted,jinja-filter,small,no-plan,5,18,18,0,1,1,0.2008,0,0.2008,8,16565,89148,5006,4,6,1.0,0.68,32280,0,0,
+counted,jinja-filter,small,plan-same-session,1,18,18,0,1,1,0.356,0.1602,0.1958,16,26088,196377,9309,7,12,1.8,1.21,41848,0,569,
+counted,jinja-filter,small,plan-same-session,2,18,18,0,1,1,0.369,0.1946,0.1743,20,28449,257709,8756,9,12,2.1,1.16,41930,0,563,
+counted,jinja-filter,small,plan-same-session,3,18,18,0,1,1,0.304,0.1518,0.1522,12,24701,156270,7460,6,11,1.5,0.97,40552,0,525,
+counted,jinja-filter,small,plan-same-session,4,18,18,0,1,1,0.3744,0.1611,0.2133,18,27353,263619,9240,9,17,1.7,1.24,43163,0,528,
+counted,jinja-filter,small,plan-same-session,5,18,18,0,1,1,0.4218,0.187,0.2348,20,36052,268008,9394,9,18,1.8,1.29,49503,0,541,
+counted,jinja-filter,small,plan-fresh-session,1,18,18,0,1,1,0.339,0.1602,0.1788,6,15765,60995,4390,3,4,0.9,0.54,31473,0,0,
+counted,jinja-filter,small,plan-fresh-session,2,18,18,0,1,1,0.419,0.1946,0.2243,8,15677,88527,6411,4,5,1.2,0.79,31413,0,0,
+counted,jinja-filter,small,plan-fresh-session,3,18,18,0,1,1,0.3443,0.1518,0.1925,8,15719,88961,4806,4,5,1.1,0.6,31300,0,0,
+counted,jinja-filter,small,plan-fresh-session,4,18,18,0,1,1,0.3331,0.1611,0.172,6,14332,60918,4405,3,6,0.8,0.53,30028,0,0,
+counted,jinja-filter,small,plan-fresh-session,5,18,18,0,1,1,0.402,0.187,0.215,8,16621,89460,5698,4,6,1.1,0.71,32268,0,0,
+counted,js-options,long,no-plan,1,159,159,0,1,1,3.6842,0,3.6842,26,314894,1822746,87256,13,25,13.4,11.41,221401,0,0,
+counted,js-options,long,no-plan,2,159,159,0,1,1,3.3344,0,3.3344,20,281350,1199391,84387,10,22,12.9,10.78,202141,0,0,
+counted,js-options,long,no-plan,3,159,159,0,1,1,3.2587,0,3.2587,16,300736,814852,79601,8,17,11.7,10.25,206054,0,0,
+counted,js-options,long,no-plan,4,159,159,0,1,1,3.3978,0,3.3978,22,288283,1345352,84361,11,24,12.0,10.73,206124,0,0,
+counted,js-options,long,no-plan,5,159,159,0,1,1,2.9216,0,2.9216,18,203333,1093114,84311,9,24,14.0,10.63,217100,0,0,
+counted,js-options,long,plan-same-session,1,159,159,0,1,1,3.3245,1.4234,1.9011,28,212154,1895346,94228,13,22,12.8,12.13,225819,0,957,
+counted,js-options,long,plan-same-session,2,159,159,0,1,1,3.255,1.4247,1.8303,30,205699,1989047,91428,14,27,13.2,11.65,221599,0,937,
+counted,js-options,long,plan-same-session,3,159,159,0,1,1,3.4071,1.5698,1.8373,32,222189,2383656,90967,15,30,12.8,11.62,238057,0,927,
+counted,js-options,long,plan-same-session,4,159,159,0,1,1,3.3287,1.3539,1.9747,30,215333,2201934,90575,15,29,14.4,11.63,228989,0,1049,
+counted,js-options,long,plan-same-session,5,159,159,0,1,1,3.0842,1.2023,1.8818,26,199337,1782941,86539,13,21,14.5,11.15,215269,0,878,
+counted,js-options,long,plan-fresh-session,1,0,159,0,0,0,1.8718,1.4234,0.4483,10,65319,241788,3667,5,12,0.7,0.55,80684,0,0,
+counted,js-options,long,plan-fresh-session,2,0,159,0,0,0,1.9102,1.4247,0.4855,10,71686,259820,3754,5,13,0.6,0.55,87339,0,0,
+counted,js-options,long,plan-fresh-session,3,0,159,0,0,0,1.9803,1.5698,0.4105,8,61284,162250,3580,4,11,0.6,0.53,76834,0,0,
+counted,js-options,long,plan-fresh-session,4,0,159,0,0,0,1.7884,1.3539,0.4345,10,64677,244427,3107,5,14,0.7,0.44,80293,0,0,
+counted,js-options,long,plan-fresh-session,5,0,159,0,0,0,1.6844,1.2023,0.4821,10,72006,286999,3230,5,9,0.6,0.47,87489,0,0,
+counted,js-options,long,plan-fresh-session-with-path,1,159,159,0,1,1,4.4025,1.4234,2.9791,20,193240,1261683,88024,10,21,11.6,10.87,209299,0,0,
+counted,js-options,long,plan-fresh-session-with-path,2,159,159,0,1,1,4.746,1.4247,3.3213,26,213052,1892648,93870,13,25,14.8,11.59,226629,0,0,
+counted,js-options,long,plan-fresh-session-with-path,3,159,159,0,1,1,4.4116,1.5698,2.8418,22,192578,1353070,80411,11,21,12.4,9.94,206234,0,0,
+counted,mock-includes,long,no-plan,1,33,33,0,1,1,8.1788,0,8.1788,2682,767013,6955266,147097,44,86,33.6,19.69,376699,0,0,
+counted,mock-includes,long,no-plan,2,33,33,0,1,1,13.7572,0,13.7572,2239,1622799,10245433,179256,57,113,66.6,25.03,389980,0,0,
+counted,mock-includes,long,no-plan,3,33,33,0,1,1,12.2994,0,12.2994,3846,1536421,7959121,150506,50,98,102.2,20.31,371727,0,0,
+counted,mock-includes,long,plan-same-session,1,33,33,0,1,1,8.8013,3.0752,5.7261,3307,650919,10145062,175221,50,97,41.7,24.2,375079,0,1302,
+counted,mock-includes,long,plan-same-session,2,33,33,0,1,1,16.0374,4.5262,11.5112,5162,2035990,10725821,184583,55,110,76.4,25.37,377873,0,1257,
+counted,mock-includes,long,plan-same-session,3,33,33,0,1,0,16.1952,4.0425,12.1527,3391,2038724,12154642,177855,58,109,89.0,24.23,377850,0,1581,
+counted,mock-includes,long,plan-fresh-session,1,7,33,0,0,0,10.514,3.0752,7.4388,3292,792161,6446352,108780,37,73,33.3,14.21,368361,0,0,
+counted,mock-includes,long,plan-fresh-session,2,18,33,0,0,0,12.1047,4.5262,7.5785,2725,570438,8533882,150431,42,107,49.5,19.14,369488,0,0,
+counted,mock-includes,long,plan-fresh-session,3,9,33,0,0,0,14.2274,4.0425,10.1849,2272,921767,12642306,151927,58,101,64.7,20.13,376834,0,0,
+counted,lambda-queues,long,no-plan,1,55,55,0,1,1,3.7648,0,3.7648,38,235616,2936733,99960,19,34,16.3,12.96,249407,0,0,
+counted,lambda-queues,long,no-plan,2,55,55,0,1,1,4.143,0,4.143,28,378683,1903065,93443,14,35,16.0,11.96,262764,0,0,
+counted,lambda-queues,long,no-plan,3,55,55,0,1,1,4.6065,0,4.6065,36,382631,2859993,106059,18,35,18.0,13.68,265682,0,0,
+counted,lambda-queues,long,no-plan,4,55,55,0,1,1,4.6038,0,4.6038,30,428993,2263225,100305,15,32,20.5,12.72,284947,0,0,
+counted,lambda-queues,long,no-plan,5,55,55,0,1,1,3.3272,0,3.3272,26,237609,1988042,87074,13,26,16.6,11.1,253610,0,0,
+counted,lambda-queues,long,plan-same-session,1,55,55,0,1,1,4.8142,2.6169,2.1973,38,402125,3047295,109700,18,46,19.0,13.82,280817,0,1279,
+counted,lambda-queues,long,plan-same-session,2,55,55,0,1,1,4.5522,2.5722,1.98,34,400440,2375255,103740,16,37,18.1,13.18,279879,0,1028,
+counted,lambda-queues,long,plan-same-session,3,55,55,0,1,1,7.4441,2.8625,4.5816,50,770137,5501051,124649,25,48,31.1,16.02,334593,0,1259,
+counted,lambda-queues,long,plan-same-session,4,55,55,0,1,1,6.3602,2.6291,3.7311,46,668151,3789646,113067,22,49,32.9,14.52,286336,0,1236,
+counted,lambda-queues,long,plan-same-session,5,55,55,0,1,1,5.0829,2.7803,2.3026,42,439118,3954248,104814,21,38,21.9,13.47,300241,0,1162,
+counted,lambda-queues,long,plan-fresh-session,1,49,55,0,0,0,6.9578,2.6169,4.3409,46,273917,4168298,106872,23,41,18.6,13.3,287670,0,0,
+counted,lambda-queues,long,plan-fresh-session,2,47,55,0,0,0,6.674,2.5722,4.1017,40,255400,3519110,106038,20,41,20.7,13.25,271383,0,0,
+counted,lambda-queues,long,plan-fresh-session,3,0,1,0,0,0,3.5004,2.8625,0.6379,10,99982,257898,4319,5,16,0.7,0.62,113335,0,0,
+counted,lambda-queues,long,plan-fresh-session,4,49,55,0,0,0,7.3573,2.6291,4.7281,50,287003,4883538,115811,25,43,30.3,14.41,303164,0,0,
+counted,lambda-queues,long,plan-fresh-session,5,0,1,0,0,0,3.347,2.7803,0.5667,12,81859,278552,5082,6,18,1.1,0.72,97543,0,0,
+counted,lambda-queues,long,plan-fresh-session-with-path,1,55,55,0,1,1,6.7608,2.6169,4.1438,42,262809,3599184,105489,21,44,25.4,13.04,276535,0,0,
+counted,lambda-queues,long,plan-fresh-session-with-path,2,55,55,0,1,1,6.4737,2.5722,3.9015,40,243161,3406374,100212,20,41,24.0,12.41,259158,0,0,
+counted,lambda-queues,long,plan-fresh-session-with-path,3,55,55,0,1,1,7.6082,2.8625,4.7457,42,390393,3734486,102332,21,52,21.2,12.64,277046,0,0,
+counted,json-schema,long,no-plan,1,116,116,0,1,1,3.7619,0,3.7619,24,310966,1510093,95247,12,23,13.1,12.37,216999,0,0,
+counted,json-schema,long,no-plan,2,116,116,0,1,1,3.4693,0,3.4693,24,278223,1519263,88712,12,25,12.8,11.31,204792,0,0,
+counted,json-schema,long,no-plan,3,116,116,0,1,0,4.0031,0,4.0031,36,305854,2519934,98483,17,28,17.1,12.72,227577,0,0,
+counted,json-schema,long,no-plan,4,116,116,0,1,0,3.991,0,3.991,28,315469,2161037,99069,14,21,16.4,12.87,226938,0,0,
+counted,json-schema,long,no-plan,5,116,116,0,1,1,3.7546,0,3.7546,24,297259,1693650,96475,12,19,15.6,12.55,217541,0,0,
+counted,json-schema,long,plan-same-session,1,116,116,0,1,0,3.9769,1.9802,1.9967,30,307309,2208075,99933,15,29,14.2,12.75,230040,0,920,
+counted,json-schema,long,plan-same-session,2,116,116,0,1,0,4.0091,2.0884,1.9206,32,300449,2102829,104307,15,25,15.0,13.4,221638,0,1034,
+counted,json-schema,long,plan-same-session,3,116,116,0,1,0,3.8864,2.0566,1.8298,26,303378,1792721,100541,13,19,14.1,12.9,225500,0,1161,
+counted,json-schema,long,plan-same-session,4,116,116,0,1,1,3.9399,2.0247,1.9153,28,299118,1994299,102269,14,24,16.2,13.11,218144,0,967,
+counted,json-schema,long,plan-same-session,5,116,116,0,1,0,3.5402,1.4998,2.0404,34,208527,2574329,99126,17,29,15.1,12.58,224465,0,1014,
+counted,json-schema,long,plan-fresh-session,1,0,116,0,0,0,2.4758,1.9802,0.4956,10,71266,241514,4548,5,17,0.9,0.65,86728,0,0,
+counted,json-schema,long,plan-fresh-session,2,0,116,0,0,0,2.7168,2.0884,0.6284,12,82424,354333,7266,6,11,1.4,1.01,98109,0,0,
+counted,json-schema,long,plan-fresh-session,3,95,116,0,0,0,4.9458,2.0566,2.8892,22,185946,1292169,85048,11,22,12.2,10.53,202064,0,0,
+counted,json-schema,long,plan-fresh-session,4,0,116,0,0,0,2.6022,2.0247,0.5776,8,95671,209281,2867,4,10,1.2,0.42,111160,0,0,
+counted,json-schema,long,plan-fresh-session,5,83,116,0,0,0,4.4691,1.4998,2.9693,26,193240,1687003,83279,13,21,12.2,10.39,209391,0,0,
+counted,json-schema,long,plan-fresh-session-with-path,1,116,116,0,1,0,5.4605,1.9802,3.4803,24,292413,1389551,87013,12,18,13.2,10.8,206015,0,0,
+counted,json-schema,long,plan-fresh-session-with-path,2,116,116,0,1,0,5.9623,2.0884,3.8739,32,297293,2299498,96368,16,23,17.0,11.93,218246,0,0,
+counted,json-schema,long,plan-fresh-session-with-path,3,116,116,0,1,0,5.3378,2.0566,3.2812,26,205231,1787792,94871,13,26,13.7,11.85,221310,0,0,
+counted,s3-events,long,no-plan,1,13,13,0,1,1,2.5477,0,2.5477,28,216289,1867911,54630,14,33,13.5,7.01,217007,0,0,
+counted,s3-events,long,no-plan,2,13,13,0,1,1,2.6372,0,2.6372,26,208310,1665840,63121,13,30,16.2,8.13,222191,0,0,
+counted,s3-events,long,no-plan,3,13,13,0,1,1,2.4217,0,2.4217,26,187292,1645360,57805,13,26,13.0,7.41,203271,0,0,
+counted,s3-events,long,no-plan,4,13,13,0,1,1,2.9064,0,2.9064,30,216334,2175289,69478,15,33,18.8,9.08,232411,0,0,
+counted,s3-events,long,no-plan,5,13,13,0,1,1,2.7433,0,2.7433,34,199926,2429846,62878,17,36,16.3,8.02,215920,0,0,
+counted,s3-events,long,plan-same-session,1,13,13,0,1,1,3.0839,1.4403,1.6436,40,220382,3032807,68763,19,44,16.5,8.84,236410,0,1237,
+counted,s3-events,long,plan-same-session,2,13,13,0,1,1,2.8202,1.4036,1.4165,32,216137,2299429,63974,16,38,17.0,8.37,232131,0,1015,
+counted,s3-events,long,plan-same-session,3,13,13,0,1,1,3.9264,2.5011,1.4253,30,433602,1901447,68897,15,41,25.4,8.82,227445,0,1060,
+counted,s3-events,long,plan-same-session,4,13,13,0,1,1,2.5517,1.2334,1.3183,28,192008,1786653,61712,14,32,18.8,7.75,205754,0,1065,
+counted,s3-events,long,plan-same-session,5,13,13,0,1,1,2.6448,1.3955,1.2493,28,202970,1750353,63986,14,32,18.2,8.11,219221,0,1187,
+counted,s3-events,long,plan-fresh-session,1,9,13,0,0,0,4.1419,1.4403,2.7016,32,196723,2237422,63518,16,31,18.7,7.84,210431,0,0,
+counted,s3-events,long,plan-fresh-session,2,13,13,0,1,1,3.8249,1.4036,2.4213,34,180592,2198671,53923,18,35,20.6,6.84,196239,0,0,
+counted,s3-events,long,plan-fresh-session,3,0,13,0,0,0,3.1012,2.5011,0.6001,10,94726,220868,4114,5,16,0.7,0.56,107849,0,0,
+counted,s3-events,long,plan-fresh-session,4,12,13,0,0,0,4.4179,1.2334,3.1845,28,355947,1667570,53556,14,37,24.3,6.62,210833,0,0,
+counted,s3-events,long,plan-fresh-session,5,10,13,0,0,0,3.807,1.3955,2.4115,32,165035,1813663,61175,16,29,14.0,7.45,180964,0,0,
+counted,s3-events,long,plan-fresh-session-with-path,1,13,13,0,1,1,4.2736,1.4403,2.8333,38,200036,2725255,64397,19,28,15.9,8.09,213757,0,0,
+counted,s3-events,long,plan-fresh-session-with-path,2,13,13,0,1,1,3.8388,1.4036,2.4352,34,175057,2231745,55669,17,30,15.2,6.93,188803,0,0,
+counted,s3-events,long,plan-fresh-session-with-path,3,13,13,0,1,1,4.7746,2.5011,2.2735,28,179262,1738289,51473,14,30,11.7,6.24,194645,0,0,
+counted,split-module,long,no-plan,1,174,174,0,1,1,4.0242,0,4.0242,40,328783,3194654,87061,19,32,14.4,11.47,245893,0,0,
+counted,split-module,long,no-plan,2,174,174,0,1,1,4.0659,0,4.0659,36,338887,2902592,89539,18,29,15.0,11.94,244074,0,0,
+counted,split-module,long,no-plan,3,174,174,0,1,1,4.6252,0,4.6252,46,363649,4102175,99318,23,31,16.4,13.29,263408,0,0,
+counted,split-module,long,no-plan,4,174,174,0,1,1,3.8367,0,3.8367,44,279451,3338421,88578,22,40,18.5,11.83,221191,0,0,
+counted,split-module,long,no-plan,5,174,174,0,1,1,3.2194,0,3.2194,40,208644,3213226,76671,20,29,16.7,10.09,222491,0,0,
+counted,split-module,long,plan-same-session,1,174,174,0,1,1,4.3255,2.7452,1.5802,42,365280,3436350,90582,20,34,14.8,11.94,257529,0,1099,
+counted,split-module,long,plan-same-session,2,174,174,0,1,1,4.7533,2.5283,2.225,46,384832,4437161,97077,23,40,16.0,12.67,277900,0,1152,
+counted,split-module,long,plan-same-session,3,174,174,0,1,1,4.2334,2.5203,1.7131,34,334703,2719515,100792,16,30,16.9,13.41,258834,0,954,
+counted,split-module,long,plan-same-session,4,174,174,0,1,1,4.3994,2.6351,1.7643,44,359544,3649056,93585,21,37,18.3,12.4,254098,0,882,
+counted,split-module,long,plan-same-session,5,174,174,0,1,1,5.0285,2.5549,2.4737,52,386192,5125193,103616,26,40,24.3,13.71,276944,0,955,
+counted,split-module,long,plan-fresh-session,1,168,174,0,0,0,5.2048,2.7452,2.4596,36,189761,2258905,52943,17,30,10.5,6.87,203583,0,0,
+counted,split-module,long,plan-fresh-session,2,168,174,0,0,0,5.517,2.5283,2.9887,42,210723,3229703,64451,21,31,10.6,8.27,226851,0,0,
+counted,split-module,long,plan-fresh-session,3,0,174,0,0,0,3.1849,2.5203,0.6646,10,100962,217982,5809,5,9,0.9,0.87,116696,0,0,
+counted,split-module,long,plan-fresh-session,4,153,174,0,0,0,5.4384,2.6351,2.8032,36,199979,2679829,63362,18,27,13.9,8.16,216064,0,0,
+counted,split-module,long,plan-fresh-session,5,151,174,0,0,0,5.2022,2.5549,2.6473,34,193887,2431679,59572,17,26,15.0,7.79,209981,0,0,
+counted,split-module,long,plan-fresh-session-with-path,1,174,174,0,1,1,5.4633,2.7452,2.718,40,185230,2654593,63040,20,33,15.6,8.2,201436,0,0,
+counted,split-module,long,plan-fresh-session-with-path,2,174,174,0,1,1,5.2005,2.5283,2.6722,44,171960,2795646,62657,22,34,14.9,8.12,188036,0,0,
+counted,split-module,long,plan-fresh-session-with-path,3,174,174,0,1,1,5.5993,2.5203,3.079,46,210371,3402013,67326,23,32,13.6,8.86,226374,0,0,
+counted,sqs-check,small,no-plan,1,4,4,0,1,1,0.3381,0,0.3381,10,42545,134436,4920,5,8,2.7,0.65,56069,0,0,
+counted,sqs-check,small,no-plan,2,4,4,0,1,1,0.3809,0,0.3809,16,42491,302671,5390,8,10,3.5,0.77,58227,0,0,
+counted,sqs-check,small,no-plan,3,4,4,0,1,1,0.4791,0,0.4791,12,60897,259074,6136,6,10,5.4,0.8,76656,0,0,
+counted,sqs-check,small,no-plan,4,4,4,0,1,1,0.3743,0,0.3743,8,54283,129313,3851,4,6,2.4,0.52,69964,0,0,
+counted,sqs-check,small,no-plan,5,4,4,0,1,1,0.3278,0,0.3278,8,42688,115651,4559,4,6,2.6,0.62,58465,0,0,
+counted,sqs-check,small,plan-same-session,1,4,4,0,1,1,0.4682,0.3427,0.1255,20,50271,380351,7036,9,15,2.2,0.97,66018,0,478,
+counted,sqs-check,small,plan-same-session,2,4,4,0,1,1,0.4516,0.3519,0.0997,16,52219,270998,6810,7,17,2.0,0.95,65709,0,426,
+counted,sqs-check,small,plan-same-session,3,4,4,0,1,1,0.4604,0.3086,0.1518,18,48444,318654,7717,8,14,4.4,1.04,64145,0,522,
+counted,sqs-check,small,plan-same-session,4,4,4,0,1,1,0.4226,0.304,0.1186,18,46236,306891,6500,8,12,3.2,0.91,61971,0,457,
+counted,sqs-check,small,plan-same-session,5,4,4,0,1,1,0.4711,0.3389,0.1322,18,52017,334802,7197,8,13,3.0,0.98,65617,0,469,
+counted,sqs-check,small,plan-fresh-session,1,4,4,0,1,1,0.6014,0.3427,0.2587,10,30930,148586,3714,5,10,1.2,0.49,46561,0,0,
+counted,sqs-check,small,plan-fresh-session,2,4,4,0,1,1,0.6755,0.3519,0.3236,12,37463,179419,5020,6,8,3.1,0.67,51008,0,0,
+counted,sqs-check,small,plan-fresh-session,3,4,4,0,1,1,0.5925,0.3086,0.2839,10,31695,142956,4839,5,7,7.7,0.64,45262,0,0,
+counted,sqs-check,small,plan-fresh-session,4,4,4,0,1,1,0.4731,0.304,0.169,8,18271,95541,2926,4,5,1.0,0.37,33905,0,0,
+counted,sqs-check,small,plan-fresh-session,5,4,4,0,1,1,0.6986,0.3389,0.3597,16,37877,278394,5728,8,14,5.5,0.75,51352,0,0,
+"pilot, not counted",jinja-match,long,no-plan,0,129,130,0,0,0,3.52,0,3.52,24,300323,1558100,85333,12,23,14.1,11.45,214326,0,0,
+"pilot, not counted",jinja-match,long,plan-same-session,0,130,130,0,1,0,4.3205,2.5203,1.8002,34,352966,2822441,99552,17,35,17.2,13.38,250988,0,869,
+"pilot, cut off",jinja-match,long,plan-fresh-session,0,126,130,0,0,0,4.7385,2.5203,2.2182,18,166357,955458,59762,9,20,9.2,7.67,192410,0,0,"API Error: 402 run budget reached: $0.7250 left, this call needs $0.7733"
+"pilot, not counted",s3-events,long,no-plan,0,13,13,0,1,1,2.7713,0,2.7713,34,207181,2455117,62213,17,35,19.9,8.11,221000,0,0,
+"pilot, not counted",s3-events,long,plan-same-session,0,13,13,0,1,1,3.1632,1.6513,1.5119,44,222880,3444870,67982,22,47,22.0,8.91,236572,0,1072,
+"pilot, not counted",bug-reports,long,no-plan,0,78,78,0,1,1,3.3181,0,3.3181,34,277966,3257588,63830,17,42,15.9,8.77,291840,0,0,
+"pilot, not counted",js-options,long,no-plan,0,138,138,0,1,1,2.9134,0,2.9134,18,244577,907696,75446,9,21,13.2,9.61,180832,0,0,
+"pilot, not counted",js-options,long,plan-same-session,0,138,138,0,1,1,3.0211,1.356,1.6651,26,193967,1501182,87547,12,28,15.3,11.24,207729,0,901,
+"pilot, not counted",json-schema,long,no-plan,0,116,116,0,1,1,3.7691,0,3.7691,30,287777,2037525,96129,15,24,18.7,12.49,212839,0,0,
+"pilot, not counted",split-module,long,no-plan,0,159,168,0,0,0,3.7599,0,3.7599,32,312079,2450334,85465,16,25,15.3,11.14,234127,0,0,
+"pilot, not counted",split-module,long,plan-same-session,0,159,168,0,0,0,4.0396,2.4688,1.5708,32,360294,2584898,86049,16,27,15.6,11.24,251371,0,1066,
+"pilot, not counted",jinja-filter,small,no-plan,0,18,18,0,1,1,0.2092,0,0.2092,10,16839,111078,5137,5,5,1.0,0.7,30349,0,0,
+"pilot, not counted",jinja-filter,small,plan-same-session,0,18,18,0,1,1,0.3397,0.1866,0.1531,16,26179,212247,8314,8,18,1.3,1.09,39649,0,600,
+"pilot, not counted",sqs-check,small,no-plan,0,4,4,0,1,1,0.3686,0,0.3686,12,44874,228592,4923,6,9,1.9,0.69,60579,0,0,
+"pilot, not counted",sqs-check,small,plan-same-session,0,4,4,0,1,1,0.4755,0.3232,0.1522,16,49417,324611,8169,8,13,1.7,1.11,65168,0,553,
+excluded: technical,bug-reports,long,no-plan,2,,,,,,,,,12,181980,518369,25114,6,,,,,,,cut off by the test machine's budget for the whole task (402)
+excluded: technical,bug-reports,long,plan-same-session,4,,,,,,,,,16,240061,1031183,42476,8,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,bug-reports,long,plan-same-session,4,,,,,,,,,22,281990,1758904,54982,10,,,,,,,cut off when the working session ended
+excluded: technical,bug-reports,long,plan-fresh-session,1,,,,,,,,,14,117613,517089,21633,7,,,,,,,cut off by the test machine's budget for the whole task (402)
+excluded: technical,bug-reports,long,plan-fresh-session,3,,,,,,,,,22,144617,886641,31228,11,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,bug-reports,long,plan-fresh-session,3,,,,,,,,,14,99029,432208,22845,7,,,,,,,cut off when the working session ended
+excluded: technical,jinja-match,long,no-plan,1,,,,,,,,,10,272457,189008,57253,5,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,jinja-match,long,no-plan,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-match,long,plan-same-session,1,,,,,,,,,14,283072,611215,53574,7,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,jinja-match,long,plan-same-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-match,long,plan-fresh-session,1,,,,,,,,,6,92263,115446,2007,3,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,jinja-match,long,plan-fresh-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-match,long,plan-fresh-session,4,,,,,,,,,16,153473,732247,59262,8,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,jinja-filter,small,no-plan,1,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-filter,small,no-plan,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-filter,small,plan-same-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-filter,small,plan-same-session,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-filter,small,plan-fresh-session,1,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,jinja-filter,small,plan-fresh-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,js-options,long,no-plan,2,,,,,,,,,14,263938,615436,78799,7,,,,,,,cut off by the test machine's budget for the whole task (402)
+excluded: technical,js-options,long,plan-same-session,4,,,,,,,,,8,98876,206517,32808,4,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,js-options,long,plan-same-session,4,,,,,,,,,12,244402,387670,58303,6,,,,,,,cut off when the working session ended
+excluded: technical,mock-includes,long,no-plan,1,,,,,,,,,20,284824,1272622,38806,10,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,mock-includes,long,no-plan,1,,,,,,,,,2405,1271704,8852462,144168,54,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,mock-includes,long,no-plan,1,,,,,,,,,26754,1870267,11293440,192978,56,,,,,,,cut off when the working session ended
+excluded: technical,mock-includes,long,no-plan,2,,,,,,,,,6,30716,61284,912,3,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,mock-includes,long,no-plan,2,,,,,,,,,2111,729898,7337427,136476,42,,,,,,,stopped by hand: machine out of memory
+excluded: technical,mock-includes,long,no-plan,2,,,,,,,,,14,209790,571913,3469,7,,,,,,,"stopped by hand seconds after the start, to stay under the money limit"
+excluded: technical,mock-includes,long,no-plan,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,mock-includes,long,plan-same-session,1,,,,,,,,,18,251170,987139,39647,9,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,mock-includes,long,plan-same-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,mock-includes,long,plan-same-session,2,,,,,,,,,38530,843493,8823447,178017,48,,,,,,,cut off when the working session ended
+excluded: technical,mock-includes,long,plan-same-session,2,,,,,,,,,18,603345,701776,53953,9,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,mock-includes,long,plan-same-session,2,,,,,,,,,12,150180,337870,2170,6,,,,,,,cut off when the working session ended
+excluded: technical,mock-includes,long,plan-same-session,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,mock-includes,long,plan-fresh-session,1,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,lambda-queues,long,no-plan,4,,,,,,,,,16,162062,687844,39756,8,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,lambda-queues,long,no-plan,4,,,,,,,,,18,375085,849578,68639,9,,,,,,,cut off when the working session ended
+excluded: technical,lambda-queues,long,plan-same-session,4,,,,,,,,,4,16999,37576,1249,2,,,,,,,cut off when the working session ended
+excluded: technical,json-schema,long,no-plan,2,,,,,,,,,6,91755,64919,38501,3,,,,,,,cut off by the test machine's budget for the whole task (402)
+excluded: technical,json-schema,long,plan-same-session,2,,,,,,,,,20,279395,1149907,86972,10,,,,,,,cut off by the test machine's budget for the whole task (402)
+excluded: technical,json-schema,long,plan-same-session,4,,,,,,,,,6,95648,70896,38517,3,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,json-schema,long,plan-same-session,4,,,,,,,,,12,203240,219453,38782,5,,,,,,,cut off when the working session ended
+excluded: technical,s3-events,long,no-plan,1,,,,,,,,,14,169588,558060,48022,7,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,s3-events,long,no-plan,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,s3-events,long,no-plan,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,s3-events,long,plan-same-session,1,,,,,,,,,26,168786,1284516,63477,11,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,s3-events,long,plan-same-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,s3-events,long,plan-same-session,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,s3-events,long,plan-fresh-session,1,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,s3-events,long,plan-fresh-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,split-module,long,no-plan,4,,,,,,,,,10,116971,295733,41495,5,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,split-module,long,no-plan,4,,,,,,,,,4,15575,37029,976,2,,,,,,,cut off when the working session ended
+excluded: technical,split-module,long,plan-same-session,2,,,,,,,,,22,332299,1360531,82177,11,,,,,,,cut off by the test machine's budget for the whole task (402)
+excluded: technical,split-module,long,plan-same-session,4,,,,,,,,,18,190378,1068473,62492,9,,,,,,,cut off by a counting mistake in the test machine's budget (402)
+excluded: technical,split-module,long,plan-same-session,4,,,,,,,,,40,350419,3141403,96477,19,,,,,,,cut off when the working session ended
+excluded: technical,split-module,long,plan-fresh-session,1,,,,,,,,,4,22764,37716,2271,2,,,,,,,cut off by the test machine's budget for the whole task (402)
+excluded: technical,sqs-check,small,no-plan,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,sqs-check,small,plan-same-session,2,,,,,,,,,6,32119,64320,1217,3,,,,,,,cut off by the test machine's money limit for one turn (402)
+excluded: technical,sqs-check,small,plan-same-session,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,sqs-check,small,plan-fresh-session,2,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,sqs-check,small,plan-fresh-session,3,,,,,,,,,0,0,0,0,0,,,,,,,"cut off by the test machine's money limit for one turn (402), before its first answer"
+excluded: technical,bug-reports,long,plan-same-session,0,,,,,,,,,14,178687,624914,5842,6,,,,,,,cut off when the working session ended
+excluded: technical,json-schema,long,plan-same-session,0,,,,,,,,,16,261071,675805,63122,8,,,,,,,cut off when the working session ended

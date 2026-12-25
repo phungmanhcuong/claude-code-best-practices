@@ -1,0 +1,40 @@
+way,label,what
+steps,Small steps,"Plan file, a fresh session for each step, a review at the end"
+steps-133k,"Small steps, 133k window","The same; Claude Code compacts near 100k instead of near 67k"
+steps-high,"Small steps, high effort",The same at high effort
+steps-low,"Small steps, low effort",The same at low effort
+steps-with-own-notes,Small steps + own notes,The same; Claude can search notes it wrote after an earlier task in the repository
+steps-notes-grep,"Small steps, details in notes",The same; some rules are only in a notes folder and found with grep
+steps-notes-search,"Small steps, details in notes, kb",The same; the notes are found with the kb search tool
+one-session,One session,One long session with a 100k window at medium effort
+one-session-1m,"One session, 1M window",Claude Code's default for Haiku 5.5
+one-session-133k,"One session, 133k window",Claude Code compacts near 100k instead of near 67k
+one-session-low,"One session, low effort",
+one-session-high,"One session, high effort",
+one-session-high-133k,"One session, high effort, 133k",
+review-1,One session + review,A second session with an empty context checks every rule and repairs
+review-2,One session + two reviews,Two such reviews
+review-2-low,"One session + two reviews, low effort",
+review-high,"One session + review, high effort",
+summary-rules,One session + summary rules,A PreCompact hook says what a compaction summary must keep
+summary-rules-review,Summary rules + review,
+summary-rules-steps,Summary rules + small steps,
+summary-rules-request,Summary rules + request again,
+summary-rules-answer-limit,Summary rules + answer limit,Answers are limited to 20000 tokens; Claude Code ends the run when one reaches that
+request-again,One session + request again,A hook prints the request and the progress file after each compaction
+checklist,One session + checklist,CLAUDE.md asks for a checklist file with every rule
+checklist-low,"One session + checklist, low effort",
+checklist-high,"One session + checklist, high effort",
+stop-check,One session + stop check,"A Stop hook asks once to check every rule again"
+stop-check-high,"One session + stop check, high effort",
+official-prompt,One session + Anthropic's prompt,The two paragraphs for Haiku 5.5 from Anthropic's prompting guide in CLAUDE.md
+search-transcript,One session + transcript search,Claude can search what a compaction dropped
+write-notes-after,One session + write notes,Claude writes 5 to 10 notes after the task
+notes-missing,Details missing,Lower limit: 6 or 7 details of the request are left out and nobody has them
+notes-pasted,Details pasted,Upper limit: the right notes are pasted into the request
+notes-grep,"Details in notes, grep",
+notes-index,"Details in notes, index file",
+notes-search-words,"Details in notes, kb by words",
+notes-search-meaning,"Details in notes, kb by meaning",
+notes-search-both,"Details in notes, kb by both",
+notes-hook,"Details in notes, found by a hook",
