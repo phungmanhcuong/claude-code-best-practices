@@ -27,7 +27,11 @@ if [ -f "$request" ] && ! cmp -s "$src" "$request"; then
   echo "another request is under way in $dir; move that folder away first"
   exit 1
 fi
-[ -f "$request" ] || cp "$src" "$request"
+if [ ! -f "$request" ]; then
+  changed=$(git status --porcelain | wc -l | tr -d ' ')
+  [ "$changed" -eq 0 ] || echo "note: $changed files are not committed yet; the review cannot tell them from the new work"
+  cp "$src" "$request"
+fi
 
 claude=${CLAUDE:-claude}
 effort=${EFFORT:-medium}

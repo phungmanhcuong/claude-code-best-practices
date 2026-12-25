@@ -27,6 +27,7 @@ long-task.sh REQUEST.md [more options for claude]
 - The state is in `.long-task/` of your repository, which git is told to ignore. Delete that folder to begin again.
 - It runs with `acceptEdits` and commits nothing. Commands need your approval in advance with `--allowedTools`
   ([which ones](long-tasks.md#let-claude-run-commands)); refused ones are printed.
+- Commit your own work first. The script tells you when it finds changes, because the review cannot tell them apart.
 - Another request in the same repository is refused while one is under way.
 - It stops when a session fails, and when two sessions in a row did not finish a step.
 - Exit code 0: done. 1: stopped or steps are still open; start the same command again. 2: wrong call.

@@ -4,7 +4,7 @@ Claude's word that it is done is not a check. A command is.
 
 ## In the order of what they bring
 
-| Check | What was seen |
+| Check | What was seen (choosing round, one or two runs on each task) |
 |---|---|
 | **A review in a fresh session** after the work | 97.6% of the hidden tests with one review, 98.1% with two (seven long tasks, 100k window) |
 | **A Stop hook that asks once to check every rule again** | 97.2% |

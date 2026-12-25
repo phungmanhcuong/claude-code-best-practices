@@ -23,8 +23,10 @@ Five tasks that were not used to choose anything. Claude Haiku 5.5, 24 and 25 De
 | Small steps, 133k window | 2 | 95.3% | 0 of 2 | – | $0.35 | 41 | 2 |
 | Small steps + own notes | 4 | 98.0% | 1 of 4 | – | $0.36 | 49 | 8 |
 
-- Small steps against one session: +8 points of hidden tests (95% range +4 to +13), at 1.8 times the cost.
-- Small steps against the 1M window: +0.9 points (-0.3 to +2.0), so no difference was shown, at 0.37 times the cost.
+- Small steps against one session: +8 points of hidden tests (95% range +1 to +15), at 1.8 times the cost.
+- Small steps against the 1M window: +1 points (-4 to +6), at 0.37 times the cost: no difference shown. Without `mock-includes`, which had one run each, the 1M window is slightly ahead.
+- The range is over the five tasks. The cost factor is the geometric mean of the factors of each task, so it differs a little from the
+  ratio of the two mean prices.
 - The last two rows ran on two and four of the five tasks, so do not compare them with the others.
 
 Hidden tests passed for each task (number of runs):
@@ -75,6 +77,8 @@ context kept filling again right after a compaction.
 > [!NOTE]
 > Most ways had one run on each task. Differences of one or two points are not proven. The low places are mostly one
 > task, `split-module` (one file of 4,600 lines), on which one long session gave up now and then.
+
+22 more runs of ways that were not tried on every task are only in [`long-tasks.csv`](data/long-tasks.csv).
 
 ## Details that are only in notes
 

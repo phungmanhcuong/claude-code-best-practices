@@ -9,12 +9,13 @@
 | Other work: frontends, data, infrastructure, new projects | Only features and repairs in Python and JavaScript libraries, and in the setups study also Go |
 | Quality beyond tests | Nobody judged design or readability |
 | Teams of agents, MCP servers, plugins, cloud sessions | |
-| Search tools of other makers | `kb` was compared with grep only |
+| Search tools of other makers | In complete runs, `kb` was compared with grep only |
 | Real notes | The notes were written for the test and are tidier than yours |
 | Windows | The kit is tested on Linux and macOS |
 
 ## Read the numbers with care
 
+- **Numbers of the choosing round look better than they are.** The best of many ways is partly luck. Only the new tasks are a fair check.
 - **Few runs.** On the new tasks there are one or two runs for each way and task. Read the result as a direction.
 - **One or two points are nothing.** Most ways had one run on each of the seven first tasks.
 - **Two studies, two results for effort.** They used other models and other tasks. Neither is wrong; do not carry one over.

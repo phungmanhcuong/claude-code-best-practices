@@ -12,6 +12,13 @@ All notable changes to this project are documented here. The format follows
 - [Blueprint](blueprint/README.md): a complete setup, for your home folder and for a project.
 - The kit: `long-task.sh`, `kb.py`, `guard.py`, `stop-gate.sh`, and settings to merge.
 
+### Fixed
+- The README recommended summary rules together with a review for one long session. That combination was one of the worst (84.9%, 2 of 8 runs
+  gave up).
+- The 95% ranges were too narrow. They are now over the tasks: small steps against one session +8 points, 1 to 15 instead of 4 to 13.
+- Several sentences said more than the runs show: what a compaction can touch, where the price advantage comes from, what a fresh session
+  with the request did.
+
 ### Changed against the tested files
 - `long-task.sh` has a readable layout, prints refused commands, and stops when two sessions in a row did not finish a step. Its
   prompts are unchanged.

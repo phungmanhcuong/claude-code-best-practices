@@ -4,7 +4,8 @@ Plan mode is a tool for finding out what you want. It is not a way to save money
 
 ## What it costs
 
-Claude Opus 5.6 at high effort, 165 runs, every request clear and complete:
+Claude Opus 5.6 at high effort, 165 runs, every request clear and complete. All runs without a plan were solved, so a gain in quality had no room to
+show; this measures the price:
 
 | Way | Long tasks solved | Cost against no plan |
 |---|---:|---:|
