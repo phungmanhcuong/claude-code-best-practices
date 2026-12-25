@@ -12,7 +12,6 @@ from __future__ import annotations
 
 import csv
 import math
-import random
 from collections.abc import Callable
 from html import escape
 from pathlib import Path
@@ -58,17 +57,20 @@ def by_task(rows: list[Row], key: Callable[[Row], float]) -> float:
     return mean([mean([key(r) for r in rows if r["task"] == t]) for t in tasks])
 
 
-def interval(stage: str, a: str, b: str, draws: int = 4000) -> tuple[float, float, float]:
-    """Points of hidden tests a has over b, and the 95% range when the runs are drawn again within each task."""
-    rnd = random.Random(1)
-    x, y = ({t: [share(r) for r in runs(stage, w) if r["task"] == t] for t in CHOOSE + CONFIRM} for w in (a, b))
-    tasks = [t for t in CHOOSE + CONFIRM if x[t] and y[t]]
+T95 = {1: 12.706, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 6: 2.447}  # two-sided 95% points of Student's t
 
-    def once(pick: Callable[[list[float]], list[float]]) -> float:
-        return mean([mean(pick(x[t])) - mean(pick(y[t])) for t in tasks])
 
-    out = sorted(once(lambda v: [rnd.choice(v) for _ in v]) for _ in range(draws))
-    return once(lambda v: v), out[int(0.025 * draws)], out[int(0.975 * draws)]
+def interval(stage: str, a: str, b: str) -> tuple[float, float, float]:
+    """Points of hidden tests a has over b, with the 95% t range over the tasks: other tasks could have been chosen."""
+    gaps = []
+    for task in CHOOSE + CONFIRM:
+        x, y = ([share(r) for r in runs(stage, w) if r["task"] == task] for w in (a, b))
+        if x and y:
+            gaps.append(mean(x) - mean(y))
+    middle, n = mean(gaps), len(gaps)
+    spread = math.sqrt(math.fsum((g - middle) ** 2 for g in gaps) / (n - 1))
+    half = T95[n - 1] * spread / math.sqrt(n)
+    return middle, middle - half, middle + half
 
 
 def cost_ratio(stage: str, a: str, b: str) -> float:
@@ -359,6 +361,8 @@ def results() -> str:
     e, elow, ehigh = interval("confirm", "steps", "one-session-1m")
     notes = [w for w in full_ways() if "notes" in w and w != "write-notes-after"]
     kept = read("summaries.csv")
+    checked = [*NEW_WAYS, "steps-133k", "steps-with-own-notes"]
+    shown = sum(len(runs("choose", w)) for w in full_ways()) + sum(len(runs("confirm", w)) for w in checked)
 
     def keeps(way: str) -> str:
         return f"{100 * mean([float(r['exact_texts_kept']) for r in kept if r['way'] == way]):.0f}%"
@@ -387,7 +391,9 @@ def results() -> str:
             "",
             table(HEAD, [way_row("confirm", w) for w in [*NEW_WAYS, "steps-133k", "steps-with-own-notes"]]),
             f"- Small steps against one session: {d:+.0f} points of hidden tests (95% range {low:+.0f} to {high:+.0f}), at {cost_ratio('confirm', 'steps', 'one-session'):.1f} times the cost.",
-            f"- Small steps against the 1M window: {e:+.1f} points ({elow:+.1f} to {ehigh:+.1f}), so no difference was shown, at {cost_ratio('confirm', 'steps', 'one-session-1m'):.2f} times the cost.",
+            f"- Small steps against the 1M window: {e:+.0f} points ({elow:+.0f} to {ehigh:+.0f}), at {cost_ratio('confirm', 'steps', 'one-session-1m'):.2f} times the cost: no difference shown. Without `mock-includes`, which had one run each, the 1M window is slightly ahead.",
+            "- The range is over the five tasks. The cost factor is the geometric mean of the factors of each task, so it differs a little from the",
+            "  ratio of the two mean prices.",
             "- The last two rows ran on two and four of the five tasks, so do not compare them with the others.",
             "",
             "Hidden tests passed for each task (number of runs):",
@@ -403,6 +409,8 @@ def results() -> str:
             "> [!NOTE]",
             "> Most ways had one run on each task. Differences of one or two points are not proven. The low places are mostly one",
             "> task, `split-module` (one file of 4,600 lines), on which one long session gave up now and then.",
+            "",
+            f"{len(RUNS) - shown} more runs of ways that were not tried on every task are only in [`long-tasks.csv`](data/long-tasks.csv).",
             "",
             "## Details that are only in notes",
             "",

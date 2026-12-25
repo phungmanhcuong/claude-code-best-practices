@@ -116,6 +116,12 @@ def test_another_request_is_refused(repo):
     assert r.returncode == 1 and "another request is under way" in r.stdout
 
 
+def test_uncommitted_work_is_named_at_the_first_start_only(repo):
+    (repo / "half.py").write_text("x = 1\n")
+    assert "note: 1 files are not committed yet" in long_task(repo, FAIL="review").stdout
+    assert "not committed yet" not in long_task(repo).stdout
+
+
 def test_a_missing_request_is_a_wrong_call(repo):
     (repo.parent / "request.md").unlink()
     assert long_task(repo).returncode == 2

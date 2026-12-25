@@ -24,14 +24,17 @@ On five new tasks with Claude Haiku 5.5:
 | One session, default 1M window | 96.7% | 0 of 6 | $1.28 | 33 |
 | One session, 100k window | 89.4% | 0 of 9 | $0.23 | 35 |
 
-Small steps beat one session with the same window by 8 points (95% range 4 to 13). Between small steps and the 1M window no
-difference was shown. On one task, `shell-completion`, the 1M window was better: 95.3% against 91.0%.
+Small steps beat one session with the same window by 8 points (95% range 1 to 15, over the five tasks). Between small steps and the 1M
+window no difference was shown: it was better on `shell-completion` (95.3% against 91.0%), small steps on `mock-includes`.
+
+Two limits: the other side was a plain session **without** a review, so a part of the gain may come from the review alone. And four of the five
+tasks are in repositories that the choosing round used, too.
 
 ## Why it works
 
 | One long session | Small steps |
 |---|---|
-| Each compaction rewrites the request from memory: 92% of its exact texts survive on average, and fewer in a bad summary | The request is read from the file each time |
+| Each compaction rewrites the request from memory: 92% of its exact texts survive on average, and fewer in a bad summary | Each session reads the request from the file |
 | Now and then the context fills again right after a compaction, and Claude Code ends the run: 8 of 197 runs | 0 of 63 runs |
 | The session judges its own work | The review did not write the code |
 | A stop loses the thread | The next command goes on at the open step |
@@ -50,7 +53,8 @@ In the tests every command was allowed, in a closed box. That is part of the res
 test command, Claude cannot try an edge case or compare with the old code. In a first real run with such a narrow list, the last step
 could not be finished at all.
 
-- Allow what your project needs: the test command, the language itself (`Bash(python3:*)`), `git diff`, `git status`.
+- Allow what your project needs: the test command, the language itself (`Bash(python3:*)`), `git diff`, `git status`. Know what you give: whoever may run
+  `python3` can do everything that you can do on this machine.
 - The script prints each refused command, and stops when two sessions in a row did not finish a step.
 - To allow everything, use a container ([safety](safety.md)).
 

@@ -23,8 +23,8 @@ repositories, graded by tests that Claude never saw. It has the practices, the n
 
 | | |
 |---|---|
-| 🪜 **Small steps for long tasks** | A plan file, a fresh session for each step, a review at the end: 97.6% of the hidden tests, against 89.4% in one long session with the same 100k window ([guide](docs/long-tasks.md)) |
-| 💵 **A third of the price** | $0.41 a run, against $1.28 with the default 1M window, which passed 96.7%. It takes twice as long |
+| 🪜 **Small steps for long tasks** | A plan file, a fresh session for each step, a review at the end: 97.6% of the hidden tests, against 89.4% in one long session with the same 100k window. Only 3 of 9 runs passed *every* test ([guide](docs/long-tasks.md)) |
+| 💵 **A third of the price** | $0.41 a run, against $1.28 with the default 1M window, which passed 96.7%. It takes twice as long. The gap comes from the price step of Haiku 5.5 at 100k tokens |
 | 📄 **The request is a file** | A compaction can lose rules of your request. A file cannot ([guide](docs/requests.md)) |
 | 🗺️ **Plan mode is not a saving** | It cost 14% more on long tasks, and the work was solved as often ([guide](docs/plan-mode.md)) |
 | 🎚️ **Effort depends on the model** | High effort helped Sonnet 5.5 and did not help Haiku 5.5 ([guide](docs/effort.md)) |
@@ -37,9 +37,9 @@ repositories, graded by tests that Claude never saw. It has the practices, the n
 | Your task | Do this | Why |
 |---|---|---|
 | Small fix, up to about 100 lines | One session, no plan | Plan mode cost 1.4 times as much here and solved the same |
-| Long feature with many rules, price matters | [Small steps](docs/long-tasks.md) with a 100k window | Quality of the 1M window at a third of the price |
+| Long feature with many rules, price matters | [Small steps](docs/long-tasks.md) with a 100k window | No difference in quality to the 1M window was shown, at a third of the price (Haiku 5.5) |
 | Long feature with many rules, time matters | One session with the default window | Half the time of small steps |
-| Long task in one session with a small window | [Summary rules](docs/context.md) and a review in a fresh session | More of the request survives each compaction |
+| Long task in one session with a small window | [Summary rules](docs/context.md), **or** a review in a fresh session | Each alone passed about 97%. Both together did badly: 2 of 8 runs gave up |
 | You are not sure what you want | [Plan mode](docs/plan-mode.md), and read the plan | Catching a wrong direction needs a person. This was not measured |
 | The next, unrelated task | A fresh session | The old one cost twice as much for the same fix |
 | Work without anybody watching | Limits, a check outside Claude, a container | [Safety](docs/safety.md) and [headless runs](docs/headless.md) |
@@ -88,7 +88,8 @@ flowchart LR
     V --> D["git diff for you"]
 ```
 
-Every session starts with an empty context and reads two files. Nothing depends on what a compaction kept. Details:
+Every session starts with an empty context and reads two files. A compaction can still happen inside a session (about one in each), but the
+next session starts from the files again. Details:
 [long tasks](docs/long-tasks.md).
 
 ## What was measured

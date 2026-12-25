@@ -22,8 +22,8 @@ words.
 
 - A compaction replaces the conversation by a summary. On average 92% of the exact names and texts of a request were still in it, and
   one long session had 4 to 10 compactions.
-- A fresh session needs the request, not only a plan. With only the plan, 10 of 38 runs were solved; with the request, all were
-  ([plan mode](plan-mode.md#a-fresh-session-needs-the-request)).
+- A fresh session needs the request, not only a plan. With only the plan, 10 of 38 runs were solved; with the path of the old transcript, where the
+  request is, 21 of 21 ([plan mode](plan-mode.md#a-fresh-session-needs-the-request)).
 - "As agreed" is fine, if the agreement is a note that Claude can find ([knowledge](knowledge.md)). When 6 or 7 details were
   missing and nobody had them, only 71.5% of the hidden tests passed.
 

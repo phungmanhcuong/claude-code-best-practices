@@ -22,7 +22,8 @@ with a reason. The larger ones:
 - One hidden test of `s3-events` allowed only one of two fair readings. It was corrected, and all runs were graded again.
 - After the first round at high effort, the ways were compared at medium effort.
 
-**The range.** 95% ranges come from drawing the runs again within each task, 4,000 times.
+**The range.** 95% ranges are over the tasks (Student's t): they say what other tasks of this kind might show. An earlier version of this page drew
+the runs again within each task. With one or two runs that gives ranges that are too narrow.
 
 ## Plan mode (165 runs)
 
@@ -32,7 +33,7 @@ with one, which is no more than chance. The dollars of Claude Code agreed with a
 
 ## Setups on large repositories (1,412 runs)
 
-Claude Sonnet 5.5 on 100 tasks from the history of Django, Prometheus and Vite and with planted bugs: 28 to look for promising setups (476
+Claude Sonnet 5.5, and Opus 5.5 in one setup, on 100 tasks from the history of Django, Prometheus and Vite and with planted bugs: 28 to look for promising setups (476
 runs), 72 held out to check them (936 runs). A run counts as solved when the tests of the repository pass.
 
 ## Settings and behaviour (406 runs)

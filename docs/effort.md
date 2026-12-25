@@ -9,11 +9,12 @@ More effort pays only where the model has room for it.
 | Haiku 5.5, 15 kinds of small task | 94% solved, $0.02 | 97% solved, $0.06 | 100% solved, $0.09 |
 
 The first row is the share of hidden tests passed; the others are tasks solved completely. In the first row, one run at medium and
-one at high gave up. Without them medium is at about 94%, so the three levels are close together there.
+one at high gave up. Without them medium is at about 94%, so the three levels are close together there. **Low effort did as well as medium in one
+session, for less money**; small steps at low effort were not tested enough to say.
 
 ## What to use
 
-- **Haiku 5.5, long tasks: medium.** High cost about twice as much and was not better: Haiku filled the small window with thinking.
+- **Haiku 5.5, long tasks: medium**, because small steps were tested with it. High cost about twice as much and was not better: Haiku filled the small window with thinking.
 - **Haiku 5.5, small tasks: low.** Every level passed nearly all of them.
 - **Sonnet 5.5, fixes and features in a large repository: high.** This is the clearest gain of all setups: 10 points more
   solved tasks (95% range 5 to 16) for 1.8 times the price.

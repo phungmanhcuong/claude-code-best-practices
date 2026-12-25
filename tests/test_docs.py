@@ -59,7 +59,7 @@ def test_numbers_of_the_long_tasks():
         assert f"{passed('confirm', way)} | {solved} | {dollars('confirm', way)} | {minutes} |" in long
     assert f"{dollars('confirm', 'steps')} a run, against {dollars('confirm', 'one-session-1m')}" in readme
     d, low, high = g.interval("confirm", "steps", "one-session")
-    assert f"by {d:.0f} points (95% range {low:.0f} to {high:.0f})" in long
+    assert f"by {d:.0f} points (95% range {low:.0f} to {high:.0f}, over" in long
     _, low, high = g.interval("confirm", "steps", "one-session-1m")
     assert low < 0 < high  # "no difference was shown"
     cells = [
