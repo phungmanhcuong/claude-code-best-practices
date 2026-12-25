@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- [Similar projects](docs/similar-projects.md): 100 repositories with the same goal, their ideas and their numbers.
 - Guides on long tasks, requests, context, effort, Plan mode, knowledge, checks, instruction files, several agents, safety and
   headless runs.
 - The data of four studies with 2,277 runs of Claude Code, and the pages and charts made from it.

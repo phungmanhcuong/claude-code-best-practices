@@ -67,6 +67,7 @@ outside party has repeated them.
 | [`summaries.csv`](data/summaries.csv) | One compaction, and how much of the request its summary kept |
 | [`plan-mode.csv`](data/plan-mode.csv) | One run of the plan-mode study; also pilots and broken runs, marked in `status` |
 | [`setups-screen.csv`](data/setups-screen.csv), [`setups-confirm.csv`](data/setups-confirm.csv) | One setup on large repositories |
+| [`similar-projects.csv`](data/similar-projects.csv), [`similar-ideas.csv`](data/similar-ideas.csv) | One project, or one idea and how many projects have it |
 | [`facts.csv`](data/facts.csv), [`behaviour.csv`](data/behaviour.csv) | One statement or question |
 | [`search-notes.csv`](data/search-notes.csv), [`search-code.csv`](data/search-code.csv) | One kind of search |
 | [`search-tokens.csv`](data/search-tokens.csv) | One question answered by Claude Code |
