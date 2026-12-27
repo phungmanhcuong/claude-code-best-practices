@@ -1,6 +1,6 @@
 # The kit
 
-Four tools. Each works alone; copy what you need.
+Four tools and a skill. Each works alone; copy what you need.
 
 | File | What it is |
 |---|---|
@@ -8,6 +8,7 @@ Four tools. Each works alone; copy what you need.
 | [`settings.json`](../kit/settings.json) | Medium effort, a 100k window and summary rules for Haiku 5.5 |
 | [`kb.py`](../kit/kb.py), [`CLAUDE.md`](../kit/CLAUDE.md) | Search and keep notes; the text that tells Claude to use it |
 | [`hooks/`](../kit/hooks), [`settings.guard.json`](../kit/settings.guard.json) | A guard for commands and files, and a gate that holds Claude until a check passes |
+| [`skills/document-design/`](../kit/skills/document-design/SKILL.md) | A suggestion for pages and diagrams: colours, and a check of the finished page ([guide](documents.md)) |
 
 ## long-task.sh
 

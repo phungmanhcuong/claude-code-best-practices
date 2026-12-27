@@ -139,3 +139,23 @@ def test_counts_of_similar_projects():
     left = [int(r["projects"]) for r in ideas]
     for n in counts:
         left.remove(n)  # every count of the page is the count of an idea
+
+
+def test_numbers_of_the_documents():
+    text, readme = ((ROOT / p).read_text() for p in ("docs/documents.md", "README.md"))
+    rows = g.read("documents.csv")
+    kinds = ("contrast", "box", "outside", "overlap")
+    names = {
+        "no-skill": "| No skill |",
+        "colour-skills": "no check that runs |",
+        "document-design": "| **document-design** |",
+    }
+    for way, name in names.items():
+        cells = []
+        for model in ("claude-haiku-5-5", "claude-sonnet-5-6"):
+            found = [sum(int(r[k]) for k in kinds) for r in rows if (r["model"], r["way"]) == (model, way)]
+            cells += [f"{found.count(0)} of {len(found)}", str(sum(found))]
+        line = next(x for x in text.splitlines() if name in x).replace("**", "")
+        assert line.endswith(" | ".join(cells) + " |"), way
+        assert sum(int(r["axe_contrast"]) > 0 for r in rows if r["way"] == way) == (way != "document-design")
+    assert f"| Haiku 5.5, Sonnet 5.6 | {len(rows)} |" in readme

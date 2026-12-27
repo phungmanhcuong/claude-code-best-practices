@@ -7,3 +7,8 @@ Anthropic, PBC.
 kit/hooks/guard.py takes up ideas from the public documentation of destructive_command_guard, cc-safety-net,
 claude-night-guard, claude-code-hooks-mastery and bouncer; no code was copied. kit/kb.py loads the model
 minishlab/blink-code-16M (MIT license) on request; the model is not part of this repository.
+
+kit/skills/document-design/palettes.json is derived from https://github.com/mattdesl/dictionary-of-colour-combinations (MIT license,
+Copyright (c) 2020 Matt DesLauriers), which builds on https://github.com/dblodorn/sanzo-wada (MIT license). Three misspelled colour names were
+corrected, and only names, hex values and combinations were kept. The full text of the license is in
+kit/skills/document-design/LICENSE-palettes.md.
