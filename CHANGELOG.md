@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- [Documents and diagrams](docs/documents.md): the skill `document-design` with a colour theme and a check of the finished page, and the data of
+  45 runs. It is a suggestion; no other part of the kit uses it.
 - [Similar projects](docs/similar-projects.md): 100 repositories with the same goal, their ideas and their numbers.
 - Guides on long tasks, requests, context, effort, Plan mode, knowledge, checks, instruction files, several agents, safety and
   headless runs.

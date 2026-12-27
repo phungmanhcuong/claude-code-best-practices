@@ -7,7 +7,7 @@
 | Requests that are not clear, and a person who corrects the plan | The best argument for Plan mode |
 | Work with a person who answers questions | All runs were alone |
 | Other work: frontends, data, infrastructure, new projects | Only features and repairs in Python and JavaScript libraries, and in the setups study also Go |
-| Quality beyond tests | Nobody judged design or readability |
+| Quality beyond tests | Nobody judged design. For [pages](documents.md) only faults that a command can find were counted |
 | Teams of agents, MCP servers, plugins, cloud sessions | |
 | Search tools of other makers | In complete runs, `kb` was compared with grep only |
 | Real notes | The notes were written for the test and are tidier than yours |

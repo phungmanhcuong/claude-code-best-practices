@@ -46,6 +46,12 @@ behaviour had five runs for each case on a small project with planted bugs.
 262 notes on eight projects, written for the test, and 2,042 with filler from public documentation. Questions were asked in three ways: by
 name, in other words, and by a situation.
 
+## Documents (45 runs)
+
+Claude Code 2.1.354, 27 December 2026, in a box of its own. Five requests, three ways, Haiku 5.5 twice and Sonnet 5.6 once for each. The
+requests were written before the first run, and every run counts. In the two ways with skills the prompt named them. The check was corrected on
+other pages before the runs, not after them. It is part of the skill that it judges; axe-core 4.14 is the second judge.
+
 ## The kit and the blueprint
 
 The tests of this repository use a stand-in for Claude. On 25 December 2026 the parts were also tried with real Claude Code 2.1.354 and
@@ -69,6 +75,7 @@ outside party has repeated them.
 | [`setups-screen.csv`](data/setups-screen.csv), [`setups-confirm.csv`](data/setups-confirm.csv) | One setup on large repositories |
 | [`similar-projects.csv`](data/similar-projects.csv), [`similar-ideas.csv`](data/similar-ideas.csv) | One project, or one idea and how many projects have it |
 | [`facts.csv`](data/facts.csv), [`behaviour.csv`](data/behaviour.csv) | One statement or question |
+| [`documents.csv`](data/documents.csv) | One page: its findings in light and dark mode together |
 | [`search-notes.csv`](data/search-notes.csv), [`search-code.csv`](data/search-code.csv) | One kind of search |
 | [`search-tokens.csv`](data/search-tokens.csv) | One question answered by Claude Code |
 

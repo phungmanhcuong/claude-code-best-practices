@@ -17,7 +17,7 @@
 ---
 
 Most advice about Claude Code is opinion. This repository keeps what was measured: real runs of Claude Code on real
-repositories, graded by tests that Claude never saw. It has the practices, the numbers behind them, and four small tools to copy.
+repositories, graded by tests that Claude never saw. It has the practices, the numbers behind them, four small tools and a skill to copy.
 
 ## Highlights
 
@@ -30,6 +30,7 @@ repositories, graded by tests that Claude never saw. It has the practices, the n
 | 🎚️ **Effort depends on the model** | High effort helped Sonnet 5.5 and did not help Haiku 5.5 ([guide](docs/effort.md)) |
 | 🔎 **Search words beat the embedding model** | Let Claude write 6 to 12 search words: the right note is in the first 3 for 92% of the questions, not 67% ([guide](docs/knowledge.md)) |
 | 🛡️ **What a deny rule lets through** | `Read(./.env)` stops `cat .env`, but not `grep -r` or a line of Python ([guide](docs/safety.md)) |
+| 🎨 **Let Claude check its pages** | With a skill that looks at the finished page, 10 of 10 pages had no text that is hard to read and no label outside its box; without it, 1 of 10 ([guide](docs/documents.md)) |
 | 🧪 **67 settings tried** | Hooks, permission rules, the sandbox, skills, flags: [what each one really does](docs/facts.md) |
 
 ## Which way for which task
@@ -118,6 +119,7 @@ That the same holds for a larger model with a much larger task is likely, but [n
 | Plan mode, December 2026 | Opus 5.6 | 165 | Does a plan save money? |
 | Setups on large repositories, November 2026 | Sonnet 5.5, Opus 5.5 | 1,412 | Do effort, plans, hooks and CLAUDE.md help? |
 | Settings and behaviour, November 2026 | Haiku 5.5, Sonnet 5.5 | 406 | What does each setting really do? |
+| Documents, December 2026 | Haiku 5.5, Sonnet 5.6 | 45 | Does a design skill make pages easier to read? |
 | [Agent patterns](https://github.com/phungmanhcuong/haiku-agent-patterns-benchmark), December 2026 | Haiku 5.5 | 887 | One agent, or several? |
 
 ## Documentation
@@ -134,6 +136,7 @@ That the same holds for a larger model with a much larger task is likely, but [n
 | [Checks](docs/checks.md) | Stop hooks, reviews, tests that Claude cannot change |
 | [Instruction files](docs/instructions.md) | CLAUDE.md, rules, skills: what is loaded, and when |
 | [Several agents](docs/agents.md) | Subagents, leads and workers, step runners |
+| [Documents and diagrams](docs/documents.md) | A suggested skill: colours that work, and a check of the finished page |
 | [Safety](docs/safety.md) | What each layer stops, and what gets past it |
 | [Headless runs](docs/headless.md) | `claude -p` in scripts: flags and limits that work |
 | [The kit](docs/kit.md) | Every option of the four tools |
